@@ -8,7 +8,7 @@ const portfolio = {
   status: "持续充电中",
   location: "中国 · 河南",
   email: "liyiheng_2026@163.com",
-  github: "https://github.com/lyh8868/lyh8868.github.io",
+  github: "https://github.com/lyh8868",
   csdn: "https://www.csdn.net",
   gitee: "https://gitee.com/li-yiheng00",
   resumeUrl: "",
